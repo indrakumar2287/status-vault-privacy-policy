@@ -90,8 +90,8 @@ Any changes will be reflected in this document.
 If you have any questions or concerns regarding this Privacy Policy, feel free to contact:
 
 Developer: Indra Kumar
-Email: add-your-email-here
-GitHub: add-your-github-link
+Email: ikapps2002@gmail.com
+GitHub: https://github.com/indrakumar2287
 
 ✅ Compliance
 
